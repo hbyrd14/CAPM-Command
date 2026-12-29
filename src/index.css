@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+@import '@fontsource/barlow/latin-400.css';
+@import '@fontsource/barlow/latin-500.css';
+@import '@fontsource/barlow/latin-600.css';
+@import '@fontsource/barlow-condensed/latin-600.css';
+
+@theme {
+  --font-sans: 'Barlow', system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow', system-ui, sans-serif;
+  --color-ground: #141619;
+  --color-panel: #1d2125;
+  --color-raised: #272c32;
+  --color-line: #3a424b;
+  --color-ink: #eeece7;
+  --color-muted: #a7afb8;
+  --color-amber: #f5a524;
+  --color-amber-deep: #3a2a0e;
+  --color-good: #43c46f;
+  --color-good-deep: #16301f;
+  --color-risk: #f2685c;
+  --color-risk-deep: #3a1c1a;
+  --color-slate: #8ba3ba;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --animate-rise: rise 0.28s ease-out both;
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(6px); }
+  }
+}
+
+@layer base {
+  :root { color-scheme: dark; }
+  body { background: var(--color-ground); color: var(--color-ink); font-family: var(--font-sans); line-height: 1.5; overflow-x: clip; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.1; text-wrap: balance; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-amber); outline-offset: 2px; }
+}
+
+@utility tnum { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
