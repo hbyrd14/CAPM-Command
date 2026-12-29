@@ -4,6 +4,10 @@ A browser strategy game for studying for the Certified Associate in Project Mana
 
 This is an independent study tool. It is not made or endorsed by PMI, and it does not guarantee a pass. All questions are original.
 
+## Play it
+
+Open https://hbyrd14.github.io/CAPM-Command/ in a browser. Every push to `main` is tested and then published there by `.github/workflows/pages.yml`.
+
 ## Run it
 
 ```bash
